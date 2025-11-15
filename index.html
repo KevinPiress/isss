@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Minha Namorada - Amor Infinito (Profissional)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="preloader">
+    <div class="loader-heart">&#10084;&#65039;</div>
+  </div>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#inicio" class="active">Início</a></li>
+        <li><a href="#detalhes">Detalhes</a></li>
+        <li><a href="#mensagens-diretas">Mensagens</a></li>
+        <li><button id="open-modal-btn" class="nav-button">Acesso Secreto</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <h1>Meu Amor Infinito</h1>
+      <p>Minha amada, você é a luz que ilumina meus dias e a perfeição em minha vida. Eu te amo mais do que palavras podem dizer.</p>
+      <div class="heart">&#10084;&#65039;</div>
+    </section>
+
+    <section class="details-container" id="detalhes">
+        <h2 class="section-title">Nossos Detalhes</h2>
+
+        <div class="accordion-item">
+            <button class="accordion-header" data-target="sobre-ela">
+                <span class="icon">&#9825;</span> Sobre a Pessoa Mais Perfeita
+            </button>
+            <div class="accordion-content" id="sobre-ela">
+                <p>Ela é a combinação perfeita de beleza, inteligência e carinho. Seu sorriso ilumina os meus dias e seu abraço é meu refúgio seguro.</p>
+                <p>Cada detalhe dela me encanta ainda mais, e sou grato por tê-la em minha vida.</p>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-header" data-target="memorias">
+                <span class="icon">&#128174;</span> Nossas Melhores Memórias
+            </button>
+            <div class="accordion-content" id="memorias">
+                <p>Lembro do nosso primeiro encontro, do brilho nos seus olhos e do aperto no meu coração. Cada instante ao seu lado é uma preciosidade que guardo com carinho.</p>
+                <p>Seja viajando, rindo ou simplesmente estando juntos, você transforma tudo em algo mágico.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="hero small-hero" id="mensagens-diretas">
+        <h2>Mensagem do Dia</h2>
+        <p>Eu te amo mais a cada dia. Sua presença é minha maior alegria e seu amor minha maior inspiração.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Feito com ❤️ para a pessoa mais perfeita do mundo.</p>
+  </footer>
+
+  <div id="secret-modal" class="modal">
+      <div class="modal-content">
+          <span class="close-btn">&times;</span>
+          <h2>&#128147; A Surpresa Mais Importante!</h2>
+          <p>Se você chegou até aqui, saiba que isso é mais do que um site: é um portal para a razão da minha vida.</p>
+          <div class="modal-cta">
+             <button class="final-cta">Clique para receber um beijo virtual!</button>
+          </div>
+      </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
